@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Chat with other testers
+    url: https://discord.gg/qxTKaJk9Qu
+    about: Questions and general chat are quicker on Discord.
+  - name: How to become a tester
+    url: https://pixelgeek.dev/apps/pixeltuner#try
+    about: The steps to join the test and install PixelTuner.
+  - name: Privacy question
+    url: https://pixelgeek.dev/privacy/pixeltuner
+    about: Read the privacy policy, or email privacy@pixelgeek.dev.
+  - name: Security problem
+    url: https://github.com/pixel-geek/pixeltuner/blob/main/SECURITY.md
+    about: Please report security problems by email, not in a public issue.

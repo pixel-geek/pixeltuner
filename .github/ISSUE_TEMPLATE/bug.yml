@@ -1,0 +1,84 @@
+name: Bug report
+description: Something in PixelTuner is broken or not behaving the way it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. One problem per report, please.
+        Do not include passwords, your email address or anything personal. Screenshots are public here.
+  - type: input
+    id: device
+    attributes:
+      label: Phone or tablet
+      placeholder: Pixel 8, Galaxy S23, Galaxy Tab S9
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      placeholder: "15"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: PixelTuner version
+      description: In PixelTuner, Settings, About
+      placeholder: 1.9.6
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Radio
+        - Podcasts
+        - Downloads
+        - Sync or sign-in
+        - Android Auto
+        - Cast
+        - Widget or notification
+        - Somewhere else
+    validations:
+      required: true
+  - type: input
+    id: what
+    attributes:
+      label: Which station or show? (if it matters)
+      placeholder: Triple J, or the name of the podcast
+  - type: textarea
+    id: doing
+    attributes:
+      label: What were you doing?
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often?
+      options:
+        - Every time
+        - Sometimes
+        - Only once
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: A screenshot helps a lot. Drag it in here.
